@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">DrugCenter</string>
+    <string name="login_text">Login Page</string>
+    <string name="usename_text">User Name</string>
+    <string name="password_text">Password</string>
+    <string name="attempts_text">Attempts :</string>
+    <string name="button_login">Login</string>
+    <string name="don_t_have_an_account_sign_up_here">Don\'t have an account ?? SIGN UP here ! !</string>
+    <string name="sign_up">SIGN UP</string>
+    <string name="name">Name</string>
+    <string name="age">Age</string>
+    <string name="gender">Gender</string>
+    <string name="hello">Hello ,</string>
+    <string name="welcome_to_drugcenter">WELCOME to DRUGCENTER !!</string>
+    <string name="blank"><![CDATA[--->]]></string>
+    <string name="about_drug_center">About Drug Center</string>
+    <string name="blank1"><![CDATA[--->]]></string>
+    <string name="search_medicine">Search Medicine</string>
+    <string name="blank2"><![CDATA[--->]]></string>
+    <string name="get_medicine_by_assuming_diseases">Get Medicine By Assuming Diseases</string>
+</resources>
