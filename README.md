@@ -1,0 +1,1 @@
+An Android-based project which consists list of medicine names, their pictures, and uses. Firebase was used as the database, and the app could also suggest the dose based on age, weight, and height. It could also givea  notification if any new medicine was added to the database.
